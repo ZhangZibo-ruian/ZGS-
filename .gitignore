@@ -1,0 +1,8 @@
+# macOS system files
+.DS_Store
+
+# Packaged release artifacts
+Windows/
+macOS-Intel/
+macOS-Apple芯片/
+
